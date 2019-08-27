@@ -1,1 +1,1 @@
-Ce wiki rassemble des éléments de documentation du [site hydrosatniger](http://hydroweb.bn.pigeosolutions.fr/).
+Ce wiki rassemble des éléments de documentation du [site hydrosatniger](http://hydrosatniger.pigeosolutions.fr/).
